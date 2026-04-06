@@ -1,0 +1,3 @@
+welcome to my devops mini project
+this is a series of my devops learning
+in this project we will cover linux git and github
